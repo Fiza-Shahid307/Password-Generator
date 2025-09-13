@@ -1,0 +1,71 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:sans-serif;
+}
+body{
+    width:100%;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(to right bottom, #0a837d0c,#081212);
+    color:white;
+}
+.container{
+    border: 0.5px solid white;
+    border-radius:10px;
+    padding:10px;
+    display:flex;
+    flex-direction:column;
+    background:transparent;
+    box-shadow:8px 8px 15px rgba(13, 51, 103, 0.18);
+}
+.container h1{
+    font-size:1.4rem;
+    color:black;
+    margin-block:15px;
+}
+#passbox{
+    width:320px;
+    margin-block:10px;
+    border:none;
+    outline:none;
+    padding:15px;
+    color:black;
+    background:white;
+}
+.inputbox{
+    position:relative;
+}
+.inputbox span{
+    position:absolute;
+    top:16px;
+    right:6px;
+    color:black;
+}
+.row{
+    display:flex;
+    margin-block:8px;
+}
+.row p , .row label{
+    flex-basis:100% ;
+    font-size:18px;
+}
+.row input[type="checkbox"]{
+    width:20px;
+    height:20px;
+}
+.getbtn{
+border:none;
+outline:none;
+background-color:azure;
+font-size:18px;
+margin-block:10px;
+padding:10px;
+font-weight:bold;
+}
+.getbtn:hover{
+    background-color:#849dc0;
+}
